@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicita tu Presupuesto - Ducati</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="presupuesto">
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="modelos.html">Modelos</a></li>
+        <li><a href="presupuesto.html" class="active">Presupuesto</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <h1>Solicita tu Presupuesto</h1>
+      <p>Queremos ayudarte a encontrar tu próxima Ducati</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="formulario">
+      <h2 class="nora">Formulario de Presupuesto</h2>
+
+      <!-- Formulario con validación por pattern -->
+      <form id="formPresupuesto" method="post">
+        <table style="margin:auto; border-spacing: 1rem; text-align:left;">
+          <tr>
+            <td><label for="nombre">Nombre completo:</label></td>
+            <td>
+              <input type="text" id="nombre" name="nombre" 
+                pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{3,50}$" 
+                title="El nombre solo puede contener letras y espacios (mínimo 3 caracteres)" 
+                required>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Correo electrónico:</label></td>
+            <td>
+              <input type="email" id="email" name="email" 
+                pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[A-Za-z]{2,}$" 
+                title="Introduce un correo válido (ejemplo@dominio.com)" 
+                required>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="telefono">Teléfono:</label></td>
+            <td>
+              <input type="tel" id="telefono" name="telefono" 
+                pattern="^\+?[0-9]{9,15}$" 
+                placeholder="+34 600 000 000" 
+                title="Introduce un número válido (9 a 15 dígitos, puede empezar con +)" 
+                required>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="modelo">Modelo de interés:</label></td>
+            <td>
+              <select id="modelo" name="modelo" required>
+                <option value="">-- Selecciona un modelo --</option>
+                <option value="panigale">Panigale V4</option>
+                <option value="monster">Monster</option>
+                <option value="multistrada">Multistrada V4</option>
+                <option value="streetfighter">Streetfighter V4</option>
+                <option value="scrambler">Scrambler</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="presupuesto">Presupuesto estimado (€):</label></td>
+            <td>
+              <input type="number" id="presupuesto" name="presupuesto" 
+                min="5000" step="500" 
+                title="El presupuesto debe ser mínimo 5000€ y múltiplos de 500" 
+                required>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="comentarios">Comentarios adicionales:</label></td>
+            <td>
+              <textarea id="comentarios" name="comentarios" rows="4" cols="30"
+                pattern=".{0,300}" 
+                title="Máximo 300 caracteres"></textarea>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" style="text-align:center;">
+              <button type="submit">Enviar Solicitud</button>
+            </td>
+          </tr>
+        </table>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p class="alto">&copy; 2025 Ducati Motorcycles. Todos los derechos reservados.</p>
+    <div>
+      <a class="instagram" href="https://www.instagram.com/ducati/?hl=es" target="_blank" rel="noopener noreferrer">
+        <img class="social" src="../images/Instagram.png" alt="Instagram" width="50" height="50">
+      </a>
+      <a class="youtube" href="https://www.youtube.com/@ducati" target="_blank" rel="noopener noreferrer">
+        <img class="social" src="../images/youtube.png" alt="YouTube" width="50" height="50">
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
